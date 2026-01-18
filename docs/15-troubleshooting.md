@@ -30,7 +30,7 @@ echo $PATH | grep npm
 **Solutions:**
 ```bash
 # Option 1: Use sudo (quick fix)
-sudo npm install -g @google/generative-ai-cli
+sudo npm install -g @google/gemini-cli
 
 # Option 2: Fix npm permissions (proper fix)
 sudo chown -R $USER /usr/local/lib/node_modules
@@ -368,16 +368,16 @@ npm install -g @google/generative-ai-cli
 ### Nuclear Option: Complete Reinstall
 ```bash
 # 1. Remove all tools
-npm uninstall -g @google/generative-ai-cli
-npm uninstall -g @anthropic-ai/claude-code
+npm uninstall -g @google/gemini-cli
+rm -f ~/.local/bin/claude && rm -rf ~/.local/share/claude && rm -rf ~/.claude && rm ~/.claude.json
 rm -rf ~/.config/gemini-cli
 rm -rf ~/.config/claude-code
 rm -rf ~/.config/opencode
 
 # 2. Reinstall from scratch
-npm install -g @google/generative-ai-cli
-npm install -g @anthropic-ai/claude-code
-curl -fsSL https://opencode.sh/install.sh | sh
+npm install -g @google/gemini-cli
+brew install codex
+curl -fsSL https://opencode.ai/install | bash
 
 # 3. Reload shell
 source ~/.bashrc

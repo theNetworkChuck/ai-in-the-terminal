@@ -26,10 +26,10 @@ Chuck's endorsement:
 
 ```bash
 # Install globally
-npm install -g @anthropic-ai/claude-code
+curl -fsSL https://claude.ai/install.sh | bash
 
 # Or with sudo if needed
-sudo npm install -g @anthropic-ai/claude-code
+sudo curl -fsSL https://claude.ai/install.sh | bash
 ```
 
 ### Verify Installation
