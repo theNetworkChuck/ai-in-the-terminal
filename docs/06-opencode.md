@@ -29,7 +29,7 @@ opencode is the **open-source** terminal AI tool that supports multiple provider
 ### Quick Install (Recommended)
 
 ```bash
-curl -fsSL https://opencode.sh/install.sh | sh
+curl -fsSL https://opencode.ai/install | bash
 ```
 
 **Reload your shell:**
@@ -42,7 +42,7 @@ source ~/.zshrc
 ### Manual Install (npm)
 
 ```bash
-npm install -g @opencodenet/cli
+npm install -g opencode-ai
 ```
 
 ### Verify Installation

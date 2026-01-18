@@ -7,10 +7,10 @@ Quick reference for all AI terminal tools covered in the video.
 ### Gemini CLI
 ```bash
 # Linux/macOS/WSL (npm)
-npm install -g @google/generative-ai-cli
+npm install -g @google/gemini-cli
 
 # With sudo (if permission error)
-sudo npm install -g @google/generative-ai-cli
+sudo npm install -g @google/gemini-cli
 
 # macOS (Homebrew)
 brew install gemini-cli
@@ -19,16 +19,16 @@ brew install gemini-cli
 ### Claude Code
 ```bash
 # All platforms (npm)
-npm install -g @anthropic-ai/claude-code
+curl -fsSL https://claude.ai/install.sh | bash
 
 # With sudo
-sudo npm install -g @anthropic-ai/claude-code
+sudo curl -fsSL https://claude.ai/install.sh | bash
 ```
 
 ### Codex (ChatGPT CLI)
 ```bash
 # Installation command
-npm install -g @openai/codex-cli
+brew install codex
 
 # Or follow OpenAI documentation
 ```
@@ -36,7 +36,7 @@ npm install -g @openai/codex-cli
 ### opencode
 ```bash
 # Installation (one command - from video)
-curl -fsSL https://opencode.sh/install.sh | sh
+curl -fsSL https://opencode.ai/install | bash
 
 # Reload shell
 source ~/.bashrc
@@ -405,7 +405,7 @@ gemini
 ### Permission Issues
 ```bash
 # Reinstall with sudo
-sudo npm install -g @google/generative-ai-cli
+sudo npm install -g @google/gemini-cli
 
 # Fix permissions
 sudo chown -R $USER /usr/local/lib/node_modules
@@ -420,6 +420,7 @@ source ~/.zshrc
 # Verify installation
 which gemini
 which claude
+which codex
 which opencode
 
 # Check PATH
