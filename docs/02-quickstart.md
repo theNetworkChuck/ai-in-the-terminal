@@ -16,7 +16,7 @@ Get up and running with AI in the terminal in **5 minutes**.
 
 **Linux / macOS / WSL:**
 ```bash
-npm install -g @google/generative-ai-cli
+sudo npm install -g @google/gemini-cli
 ```
 
 **macOS (Homebrew):**
