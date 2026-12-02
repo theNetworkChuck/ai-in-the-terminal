@@ -1,0 +1,36 @@
+﻿name: WikiLife Terminal-AI Docs & Sync CI
+
+on:
+  push:
+    branches: [ main, feat/wikilive-integration ]
+  pull_request:
+    branches: [ main ]
+  schedule:
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  validate-and-build-docs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Audit Markdown & Documentation Structure
+        run: |
+          echo "=== Auditing AI-in-the-Terminal Documentation ==="
+          find . -name "*.md" -type f -exec echo "Found: {}" \;
+          python3 -c "import glob; files=glob.glob('**/*.md', recursive=True); assert len(files)>0, 'No MD files'; print(f'Verified {len(files)} markdown guides successfully.')"
+
+      - name: Upload Documentation Artifact to GitHub
+        uses: actions/upload-artifact@v4
+        with:
+          name: wikilive-ai-terminal-guides
+          path: |
+            README.md
+            docs/
